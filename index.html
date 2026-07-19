@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Rana Abd El Moneam Mohamed, a Junior UI/UX Designer based in Alexandria, Egypt.">
+    <title>Rana Abd El Moneam Mohamed - Junior UI/UX Designer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="navbar container">
+            <a href="#hero" class="logo">Rana<span>.UX</span></a>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Resume</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" aria-label="Toggle Theme">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <h3>Hello, I'm</h3>
+                    <h1 class="glitch" data-text="Rana Abd El Moneam Mohamed">Rana Abd El Moneam Mohamed</h1>
+                    <h2 class="typing-container">Junior UI/UX Designer | Computer Engineer</h2>
+                    <p class="hero-description reveal">
+                        "Designing intuitive and user-centered digital experiences through research and thoughtful
+                        design."
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Me</a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                        <a href="cv.html" target="_blank" class="btn btn-outline"><i class="fas fa-file-alt"></i> View &
+                            Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal reveal-right">
+                    <div class="profile-image-container">
+                        <img src="images/profile.png" alt="Rana Abd El Moneam Mohamed" class="profile-img">
+                        <div class="glow-effect"></div>
+                    </div>
+                    <div class="abstract-shape">
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                        <div class="glass-card hero-glass-card">
+                            <i class="fa-solid fa-pen-nib"></i>
+                            <p>Creative</p>
+                        </div>
+                        <div class="glass-card hero-glass-card-2">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <p>Problem Solver</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>About Me</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-content glass-panel reveal">
+                    <div class="about-text">
+                        <p>
+                            I am a Junior UI/UX Designer combining an analytical Computer Engineering background with
+                            deep empathy for users to solve complex problems. I specialize in research-driven design,
+                            translating core user needs into clean, functional, and visually appealing interfaces. By
+                            applying structured engineering frameworks to the design thinking process, I ensure every
+                            digital experience I create is highly intuitive for the user, highly accessible, and
+                            strategically aligned with business goals.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>My Expertise</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- UX Skills -->
+                    <div class="skill-category glass-panel reveal reveal-left">
+                        <div class="category-header">
+                            <div class="icon-box"><i class="fas fa-users-cog"></i></div>
+                            <h3>UX Skills</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-search"></i> User Research</li>
+                            <li><i class="fas fa-user"></i> Personas</li>
+                            <li><i class="fas fa-heart"></i> Empathy Mapping</li>
+                            <li><i class="fas fa-route"></i> User Journey Mapping</li>
+                            <li><i class="fas fa-sitemap"></i> Information Architecture</li>
+                            <li><i class="fas fa-project-diagram"></i> User Flows</li>
+                            <li><i class="fas fa-pencil-ruler"></i> Wireframing</li>
+                            <li><i class="fas fa-mobile-alt"></i> Prototyping</li>
+                            <li><i class="fas fa-vial"></i> Usability Testing</li>
+                            <li><i class="fas fa-chess"></i> Competitive Analysis</li>
+                            <li><i class="fas fa-clipboard-check"></i> Heuristic Evaluation</li>
+                            <li><i class="fas fa-lightbulb"></i> Design Thinking</li>
+                        </ul>
+                    </div>
+
+                    <!-- UI Skills -->
+                    <div class="skill-category glass-panel reveal">
+                        <div class="category-header">
+                            <div class="icon-box"><i class="fas fa-palette"></i></div>
+                            <h3>UI Skills</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-eye"></i> Visual Design</li>
+                            <li><i class="fas fa-hand-pointer"></i> Interaction Design</li>
+                            <li><i class="fas fa-laptop-house"></i> Responsive Design</li>
+                            <li><i class="fas fa-universal-access"></i> Accessibility</li>
+                            <li><i class="fas fa-layer-group"></i> Design Systems</li>
+                            <li><i class="fas fa-font"></i> Typography</li>
+                            <li><i class="fas fa-fill-drip"></i> Color Theory</li>
+                            <li><i class="fas fa-border-all"></i> Grid Systems</li>
+                            <li><i class="fas fa-cubes"></i> Component Design</li>
+                            <li><i class="fas fa-align-left"></i> Auto Layout</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category glass-panel reveal">
+                        <div class="category-header">
+                            <div class="icon-box"><i class="fas fa-tools"></i></div>
+                            <h3>Tools</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fab fa-figma"></i> Figma</li>
+                            <li><i class="fas fa-pen-nib"></i> FigJam</li>
+                            <li><i class="fas fa-project-diagram"></i> Miro</li>
+                            <li><i class="fas fa-camera-retro"></i> Adobe Photoshop</li>
+                            <li><i class="fas fa-vector-square"></i> Adobe Illustrator</li>
+                            <li><i class="fas fa-object-group"></i> Adobe XD</li>
+                            <li><i class="fas fa-paint-brush"></i> Canva</li>
+                        </ul>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-category glass-panel reveal reveal-right">
+                        <div class="category-header">
+                            <div class="icon-box"><i class="fas fa-brain"></i></div>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-puzzle-piece"></i> Problem Solving</li>
+                            <li><i class="fas fa-comments"></i> Communication</li>
+                            <li><i class="fas fa-users"></i> Teamwork</li>
+                            <li><i class="fas fa-hourglass-half"></i> Time Management</li>
+                            <li><i class="fas fa-sync-alt"></i> Adaptability</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Process Section -->
+        <section id="process" class="process section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Design Process</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="process-grid">
+                    <div class="process-card glass-panel reveal">
+                        <div class="process-icon"><i class="fas fa-search"></i></div>
+                        <h3>Research</h3>
+                        <p>Understanding user needs, behaviors, and pain points through qualitative and quantitative
+                            research methods.</p>
+                    </div>
+                    <div class="process-card glass-panel reveal" style="transition-delay: 0.1s;">
+                        <div class="process-icon"><i class="fas fa-crosshairs"></i></div>
+                        <h3>Define</h3>
+                        <p>Synthesizing research findings to define clear problem statements, personas, and user
+                            journeys.</p>
+                    </div>
+                    <div class="process-card glass-panel reveal" style="transition-delay: 0.2s;">
+                        <div class="process-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Ideate</h3>
+                        <p>Brainstorming solutions, sketching concepts, and exploring different design directions and
+                            architectures.</p>
+                    </div>
+                    <div class="process-card glass-panel reveal" style="transition-delay: 0.3s;">
+                        <div class="process-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>Wireframe</h3>
+                        <p>Creating low-fidelity wireframes to establish layout, structure, and user flows before visual
+                            design.</p>
+                    </div>
+                    <div class="process-card glass-panel reveal" style="transition-delay: 0.4s;">
+                        <div class="process-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Prototype</h3>
+                        <p>Developing high-fidelity interactive prototypes to simulate the final product experience and
+                            micro-interactions.</p>
+                    </div>
+                    <div class="process-card glass-panel reveal" style="transition-delay: 0.5s;">
+                        <div class="process-icon"><i class="fas fa-vial"></i></div>
+                        <h3>Test</h3>
+                        <p>Conducting usability testing to validate design decisions, gather feedback, and iterate for
+                            continuous improvement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Featured Projects</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-panel reveal">
+                        <div class="project-img placeholder-img indrive-img">
+                            <span><i class="fas fa-car"></i></span>
+                            <div class="project-overlay"><span>InDrive UX Case Study</span></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>InDrive UX Case Study</h3>
+                            <p class="project-desc">A comprehensive UX redesign case study focused on improving the
+                                driver and passenger booking experience through empathy-driven research and iterative
+                                design.</p>
+                            <div class="project-meta">
+                                <div class="project-meta-item"><i
+                                        class="fas fa-user-tie"></i><span><strong>Role:</strong> UX Designer</span>
+                                </div>
+                                <div class="project-meta-item"><i class="fas fa-tools"></i><span><strong>Tools:</strong>
+                                        Figma, FigJam</span></div>
+                            </div>
+                            <div class="project-activities">
+                                <span class="activity-tag">User Research</span>
+                                <span class="activity-tag">Personas</span>
+                                <span class="activity-tag">User Flows</span>
+                                <span class="activity-tag">Wireframing</span>
+                                <span class="activity-tag">Hi-Fi Prototype</span>
+                            </div>
+                            <a href="https://www.behance.net/ranasalah37" target="_blank"
+                                class="btn btn-primary btn-sm">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-panel reveal" style="transition-delay: 0.1s;">
+                        <div class="project-img placeholder-img instapay-img">
+                            <span><i class="fas fa-mobile-alt"></i></span>
+                            <div class="project-overlay"><span>InstaPay UX Analysis</span></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>InstaPay UX Analysis & Optimization</h3>
+                            <p class="project-desc">A UX analysis and optimization project for the InstaPay financial
+                                app, applying structured problem-solving frameworks to uncover usability and
+                                accessibility gaps.</p>
+                            <div class="project-meta">
+                                <div class="project-meta-item"><i
+                                        class="fas fa-user-tie"></i><span><strong>Role:</strong> UX Researcher &
+                                        Analyst</span></div>
+                                <div class="project-meta-item"><i class="fas fa-tools"></i><span><strong>Tools:</strong>
+                                        Miro, FigJam</span></div>
+                            </div>
+                            <div class="project-activities">
+                                <span class="activity-tag">5W's Framework</span>
+                                <span class="activity-tag">User Journey Mapping</span>
+                                <span class="activity-tag">Heuristic Evaluation</span>
+                                <span class="activity-tag">Accessibility Audit</span>
+                            </div>
+                            <a href="https://www.behance.net/ranasalah37" target="_blank"
+                                class="btn btn-primary btn-sm">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-panel reveal" style="transition-delay: 0.2s;">
+                        <div class="project-img placeholder-img redesign-img">
+                            <span><i class="fas fa-layer-group"></i></span>
+                            <div class="project-overlay"><span>Mobile App Redesign</span></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Mobile App Redesign Concept</h3>
+                            <p class="project-desc">A UI redesign concept project focusing on improving visual
+                                hierarchy, navigation clarity, and interface consistency across multiple app screens.
+                            </p>
+                            <div class="project-meta">
+                                <div class="project-meta-item"><i
+                                        class="fas fa-user-tie"></i><span><strong>Role:</strong> UI Designer</span>
+                                </div>
+                                <div class="project-meta-item"><i class="fas fa-tools"></i><span><strong>Tools:</strong>
+                                        Figma</span></div>
+                            </div>
+                            <div class="project-activities">
+                                <span class="activity-tag">UI Redesign</span>
+                                <span class="activity-tag">Visual Hierarchy</span>
+                                <span class="activity-tag">Component Design</span>
+                                <span class="activity-tag">Interactive Prototype</span>
+                            </div>
+                            <a href="https://www.behance.net/ranasalah37" target="_blank"
+                                class="btn btn-primary btn-sm">View Case Study <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section (Education & Experience) -->
+        <section id="education" class="resume section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Resume</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="resume-container">
+                    <!-- Education Timeline -->
+                    <div class="resume-column reveal reveal-left">
+                        <h3 class="column-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item glass-panel">
+                                <div class="timeline-dot"></div>
+                                <h4 class="timeline-title">Bachelor of Computer Engineering</h4>
+                                <h5 class="timeline-subtitle">Pharos University in Alexandria</h5>
+                                <p class="timeline-text">
+                                    <strong>Graduation Project:</strong> Currency Detection System Using Egyptian
+                                    Banknotes<br>
+                                    <strong>Grade:</strong> Excellent
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Timeline -->
+                    <div class="resume-column reveal reveal-right">
+                        <h3 class="column-title"><i class="fas fa-briefcase"></i> Experience</h3>
+                        <div class="timeline">
+                            <div class="timeline-item glass-panel">
+                                <div class="timeline-dot"></div>
+                                <h4 class="timeline-title">IT Intern</h4>
+                                <h5 class="timeline-subtitle">Environmental Affairs Management | 2022</h5>
+                                <ul class="timeline-list">
+                                    <li>Provided IT support and maintained operational stability for internal systems.
+                                    </li>
+                                    <li>Produced and organized comprehensive system documentation to improve team
+                                        workflows.</li>
+                                    <li>Contributed to workplace safety and environmental awareness initiatives.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Volunteer Experience -->
+                <div class="resume-container mt-section">
+                    <div class="resume-column full-width reveal">
+                        <h3 class="column-title"><i class="fas fa-hands-helping"></i> Volunteer Experience</h3>
+                        <div class="timeline">
+                            <div class="timeline-item glass-panel">
+                                <div class="timeline-dot"></div>
+                                <h4 class="timeline-title">HR Volunteer & Coordinator</h4>
+                                <h5 class="timeline-subtitle">Khair Team — Pharos University | 2019–2023</h5>
+                                <ul class="timeline-list">
+                                    <li>Coordinated and managed volunteer teams for various university social and
+                                        cultural events.</li>
+                                    <li>Led event planning and execution, ensuring smooth operations and team alignment.
+                                    </li>
+                                    <li>Facilitated internal communication between departments and volunteers to achieve
+                                        project goals.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Languages -->
+        <section id="certifications" class="certifications section">
+            <div class="container">
+                <div class="cert-lang-grid">
+                    <!-- Certifications -->
+                    <div class="cert-section">
+                        <div class="section-title reveal">
+                            <h2>Certifications</h2>
+                            <div class="underline left-align"></div>
+                        </div>
+                        <div class="cert-grid">
+                            <div class="cert-card glass-panel reveal">
+                                <div class="cert-icon-wrap"><i class="fas fa-paint-brush"></i></div>
+                                <h4>UI/UX Design</h4>
+                                <p class="cert-issuer">Route Academy — 2025</p>
+                            </div>
+                            <div class="cert-card glass-panel reveal">
+                                <div class="cert-icon-wrap"><i class="fas fa-code"></i></div>
+                                <h4>Software Development Process</h4>
+                                <p class="cert-issuer">Coursera</p>
+                            </div>
+                            <div class="cert-card glass-panel reveal">
+                                <div class="cert-icon-wrap"><i class="fab fa-redhat"></i></div>
+                                <h4>Red Hat System Administration</h4>
+                                <p class="cert-issuer">Red Hat</p>
+                            </div>
+                            <div class="cert-card glass-panel reveal">
+                                <div class="cert-icon-wrap"><i class="fas fa-shield-alt"></i></div>
+                                <h4>Introduction to Cybersecurity</h4>
+                                <p class="cert-issuer">Cisco Networking Academy</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="lang-section">
+                        <div class="section-title reveal">
+                            <h2>Languages</h2>
+                            <div class="underline left-align"></div>
+                        </div>
+                        <div class="lang-container glass-panel reveal reveal-right">
+                            <div class="lang-badge">
+                                <div class="lang-flag"><i class="fas fa-globe-africa"></i></div>
+                                <div class="lang-info">
+                                    <span class="lang-name">Arabic</span>
+                                    <span class="lang-level native">Native</span>
+                                </div>
+                            </div>
+                            <div class="lang-badge">
+                                <div class="lang-flag"><i class="fas fa-globe-europe"></i></div>
+                                <div class="lang-info">
+                                    <span class="lang-name">English</span>
+                                    <span class="lang-level good">Very Good (B2)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I Can Do Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>What I Can Do</h2>
+                    <div class="underline"></div>
+                    <p class="section-subtitle">Here's how I can contribute to your product and team</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass-panel reveal">
+                        <div class="service-icon"><i class="fas fa-search"></i></div>
+                        <h3>UX Research</h3>
+                        <p>Conducting user interviews, surveys, and usability tests to uncover real insights that drive
+                            design decisions.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.1s;">
+                        <div class="service-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3>User Flows</h3>
+                        <p>Mapping clear, logical user journeys that minimize friction and guide users to their goals
+                            efficiently.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.2s;">
+                        <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>Wireframing</h3>
+                        <p>Building low-fidelity wireframes to validate structure, hierarchy, and content layout before
+                            visual design.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.3s;">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h3>Interactive Prototyping</h3>
+                        <p>Creating high-fidelity, interactive Figma prototypes that realistically simulate the final
+                            user experience.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.4s;">
+                        <div class="service-icon"><i class="fas fa-vial"></i></div>
+                        <h3>Usability Testing</h3>
+                        <p>Running structured testing sessions to identify pain points and validate design decisions
+                            with real users.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.5s;">
+                        <div class="service-icon"><i class="fas fa-laptop-house"></i></div>
+                        <h3>Responsive UI Design</h3>
+                        <p>Designing adaptive interfaces that look and feel seamless across all screen sizes and
+                            devices.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.6s;">
+                        <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Design Systems</h3>
+                        <p>Building and maintaining structured design systems with reusable components for consistency
+                            and scalability.</p>
+                    </div>
+                    <div class="service-card glass-panel reveal" style="transition-delay: 0.7s;">
+                        <div class="service-icon"><i class="fas fa-universal-access"></i></div>
+                        <h3>Accessibility</h3>
+                        <p>Applying WCAG guidelines to ensure digital products are inclusive and accessible to all
+                            users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Get In Touch</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="contact-container glass-panel reveal">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+                        <div class="info-item">
+                            <div class="icon"><a href="mailto:ranasalah120@gmail.com" style="color: inherit;"><i
+                                        class="fas fa-envelope"></i></a></div>
+                            <div class="details">
+                                <h4>Email</h4>
+                                <a href="mailto:ranasalah120@gmail.com" class="contact-link">ranasalah120@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon"><a href="tel:01026188426" style="color: inherit;"><i
+                                        class="fas fa-phone-alt"></i></a></div>
+                            <div class="details">
+                                <h4>Phone</h4>
+                                <a href="tel:01026188426" class="contact-link">01026188426</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon"><a href="https://www.linkedin.com/in/ranaabdelmoneam" target="_blank"
+                                    style="color: inherit;"><i class="fab fa-linkedin"></i></a></div>
+                            <div class="details">
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/ranaabdelmoneam" target="_blank"
+                                    class="contact-link">Rana Abd El Moneam Mohamed</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon"><a href="https://maps.google.com/?q=Alexandria, Egypt" target="_blank"
+                                    style="color: inherit;"><i class="fas fa-map-marker-alt"></i></a></div>
+                            <div class="details">
+                                <h4>Location</h4>
+                                <a href="https://maps.google.com/?q=Alexandria, Egypt" target="_blank"
+                                    class="contact-link">Alexandria, Egypt</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form"
+                            action="https://formsubmit.co/rana24mohmed@gmail.com" method="POST" novalidate>
+                            <div class="input-group">
+                                <input type="text" id="name" name="name" required placeholder="Your Name">
+                                <span class="error-msg">Please enter your name</span>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required placeholder="Your Email">
+                                <span class="error-msg">Please enter a valid email</span>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="subject" name="subject" required placeholder="Subject">
+                                <span class="error-msg">Please enter a subject</span>
+                            </div>
+                            <div class="input-group">
+                                <textarea id="message" name="message" rows="5" required
+                                    placeholder="Your Message"></textarea>
+                                <span class="error-msg">Please enter your message</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                    class="fas fa-paper-plane"></i></button>
+                            <div id="form-success" class="form-message">Message sent successfully!</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Rana<span>.UX</span></div>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ranaabdelmoneam" target="_blank" class="social-icon"
+                    aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.behance.net/ranasalah37" target="_blank" class="social-icon"
+                    aria-label="Behance"><i class="fab fa-behance"></i></a>
+                <a href="https://dribbble.com/ranasalah120" target="_blank" class="social-icon" aria-label="Dribbble"><i
+                        class="fab fa-dribbble"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Rana Abd El Moneam Mohamed. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

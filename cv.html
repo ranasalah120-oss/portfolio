@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rana Abd El Moneam Mohamed - CV</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- html2pdf library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --text-main: #333;
+            --text-light: #666;
+            --bg-color: #f4f7f6;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .actions {
+            margin-bottom: 20px;
+            display: flex;
+            gap: 15px;
+        }
+        .btn {
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #4f46e5;
+        }
+        .cv-container {
+            background: #fff;
+            width: 100%;
+            max-width: 800px;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            margin: 0 0 10px;
+            font-size: 28px;
+            color: var(--primary-color);
+        }
+        .header p {
+            margin: 5px 0;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+        .header a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        .section-title {
+            color: var(--primary-color);
+            font-size: 18px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        .content p {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+        .content ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+        .content li {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 5px;
+        }
+        .job-item {
+            margin-bottom: 15px;
+        }
+        .job-title {
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+        .job-meta {
+            font-size: 13px;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="actions">
+        <button class="btn" onclick="downloadPDF()"><i class="fas fa-file-pdf"></i> Download as PDF</button>
+        <a href="index.html" class="btn" style="background-color: #64748b;"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+    </div>
+
+    <div class="cv-container" id="cv-content">
+        <div class="header">
+            <h1>Rana Abd El Moneam Mohamed</h1>
+            <p>
+                Alexandria, Egypt | (+20) 01026188426 | <a href="mailto:rana24mohmed@gmail.com">rana24mohmed@gmail.com</a><br>
+                LinkedIn: <a href="https://www.linkedin.com/in/ranaabdelmoneam" target="_blank">linkedin.com/in/ranaabdelmoneam</a>
+            </p>
+        </div>
+
+        <div class="content">
+            <h2 class="section-title">1. Professional Summary</h2>
+            <p>Junior UI/UX Designer and Computer Engineering Graduate with hands-on experience in user research, wireframing, prototyping, usability testing, and design thinking. Completed 3+ UX case studies and designed 20+ mobile screens using Figma with strong focus on usability, accessibility, and user-centered design. Passionate about creating intuitive digital experiences and improving product usability through research-driven design decisions.</p>
+
+            <h2 class="section-title">2. Skills</h2>
+            <ul>
+                <li><strong>UX Skills:</strong> User Research, Personas, Empathy Mapping, User Journey Mapping, Information Architecture, Wireframing, Prototyping, Usability Testing, Design Thinking</li>
+                <li><strong>UI Skills:</strong> Visual Design, Interaction Design, Responsive Design, Accessibility, Design Systems</li>
+                <li><strong>Tools:</strong> Figma, Adobe Photoshop, Canva, FigJam, Miro</li>
+                <li><strong>Other Skills:</strong> Problem Solving, Communication, Teamwork, Time Management, Adaptability</li>
+            </ul>
+
+            <h2 class="section-title">3. Education</h2>
+            <div class="job-item">
+                <div class="job-title">Bachelor of Computer Engineering</div>
+                <div class="job-meta">Pharos University in Alexandria (PUA) | 2024</div>
+                <p><strong>Graduation Project:</strong> Currency Detection System Using Egyptian Banknotes (Grade: Excellent)</p>
+            </div>
+
+            <h2 class="section-title">4. Projects</h2>
+            <div class="job-item">
+                <div class="job-title">InDrive App UX Case Study</div>
+                <ul>
+                    <li>Conducted user research with 10+ users to identify pain points</li>
+                    <li>Created 3 user flows, wireframes, and high-fidelity prototypes using Figma</li>
+                    <li>Improved navigation efficiency by 30% through redesign recommendations</li>
+                </ul>
+            </div>
+            <div class="job-item">
+                <div class="job-title">InstaPay UX Analysis & Optimization</div>
+                <ul>
+                    <li>Applied 5W’s Problem Solving Framework</li>
+                    <li>Analyzed 5+ user journeys to identify usability issues</li>
+                    <li>Proposed accessibility and UX improvements to enhance user experience</li>
+                </ul>
+            </div>
+            <div class="job-item">
+                <div class="job-title">Mobile App Redesign Concept</div>
+                <ul>
+                    <li>Redesigned 10+ screens improving navigation and visual hierarchy</li>
+                    <li>Built interactive prototypes using Figma</li>
+                    <li>Enhanced consistency and accessibility across UI components</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">5. Experience</h2>
+            <div class="job-item">
+                <div class="job-title">IT Intern – Environmental Affairs Management</div>
+                <div class="job-meta">2022</div>
+                <ul>
+                    <li>Supported IT operations and system documentation</li>
+                    <li>Assisted in environmental awareness and workplace safety processes</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">6. Certifications & Courses</h2>
+            <ul>
+                <li>UI/UX Design – Route Academy (2025)</li>
+                <li>CCNA</li>
+                <li>Red Hat System Administration</li>
+                <li>Introduction to Cybersecurity (Cisco)</li>
+                <li>Software Development Process</li>
+            </ul>
+
+            <h2 class="section-title">7. Volunteer Experience</h2>
+            <div class="job-item">
+                <div class="job-title">Khair Team – Pharos University</div>
+                <div class="job-meta">2019–2023</div>
+                <ul>
+                    <li>HR coordination and volunteer management</li>
+                    <li>Supported event organization and team communication</li>
+                    <li>Assisted in planning and execution of university activities</li>
+                </ul>
+            </div>
+
+            <h2 class="section-title">8. Languages</h2>
+            <ul>
+                <li>English (Very Good)</li>
+                <li>Arabic (Native)</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function downloadPDF() {
+            var element = document.getElementById('cv-content');
+            var opt = {
+                margin:       10,
+                filename:     'Rana_AbdElMoneam_CV.pdf',
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2 },
+                jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            };
+
+            html2pdf().set(opt).from(element).save();
+        }
+    </script>
+</body>
+</html>
