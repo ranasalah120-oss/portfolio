@@ -142,18 +142,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================================================
-       Contact Form Validation
+       Contact Form Validation & Web3Forms Submission
        ========================================================================== */
     const contactForm = document.getElementById('contact-form');
     const formSuccess = document.getElementById('form-success');
 
     if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-            // Validate before allowing native POST to formsubmit.co
+        const requiredFields = contactForm.querySelectorAll('input[required], textarea[required]');
+
+        contactForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
             let isValid = true;
-            const inputs = this.querySelectorAll('input, textarea');
-            
-            inputs.forEach(input => {
+            requiredFields.forEach(input => {
                 if (input.value.trim() === '') {
                     input.parentElement.classList.add('error');
                     isValid = false;
@@ -171,18 +172,47 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
 
-            if (!isValid) {
-                e.preventDefault(); // Only block if validation fails
-            } else {
-                const submitBtn = this.querySelector('.submit-btn');
-                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-                // Allow native form POST to proceed to formsubmit.co
+            if (!isValid) return;
+
+            const submitBtn = this.querySelector('.submit-btn');
+            const defaultBtnHTML = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+            if (formSuccess) {
+                formSuccess.classList.remove('show', 'error');
+            }
+
+            try {
+                const formData = new FormData(this);
+                const response = await fetch(this.action, {
+                    method: 'POST',
+                    body: formData
+                });
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    this.reset();
+                    if (formSuccess) {
+                        formSuccess.textContent = 'Message sent successfully!';
+                        formSuccess.classList.add('show');
+                    }
+                } else {
+                    throw new Error(result.message || 'Failed to send message.');
+                }
+            } catch (err) {
+                if (formSuccess) {
+                    formSuccess.textContent = 'Could not send message. Please try again.';
+                    formSuccess.classList.add('show', 'error');
+                }
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = defaultBtnHTML;
             }
         });
 
         // Remove error state on input
-        const inputs = contactForm.querySelectorAll('input, textarea');
-        inputs.forEach(input => {
+        requiredFields.forEach(input => {
             input.addEventListener('input', function() {
                 this.parentElement.classList.remove('error');
             });
