@@ -3,15 +3,22 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ==========================================================================
        Loading Screen
        ========================================================================== */
-    window.addEventListener('load', () => {
+    const hideLoader = () => {
         const loader = document.getElementById('loader');
+        if (!loader) return;
         setTimeout(() => {
             loader.style.opacity = '0';
             setTimeout(() => {
                 loader.style.display = 'none';
             }, 500);
-        }, 500); // small delay for visual effect
-    });
+        }, 500);
+    };
+
+    if (document.readyState === 'complete') {
+        hideLoader();
+    } else {
+        window.addEventListener('load', hideLoader);
+    }
 
     /* ==========================================================================
        Dark/Light Mode Toggle
@@ -69,8 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const backToTopBtn = document.getElementById('back-to-top');
 
     window.addEventListener('scroll', () => {
-        let current = '';
-        const scrollY = window.pageYOffset;
+        const scrollY = window.scrollY;
 
         // Sticky Header
         if (scrollY > 50) {
@@ -111,10 +117,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================================================
-       Typing Effect — disabled (h2 is now a static title)
-       ========================================================================== */
-
-    /* ==========================================================================
        Scroll Reveal Animations
        ========================================================================== */
     const revealElements = document.querySelectorAll('.reveal');
@@ -138,10 +140,6 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(el => {
         revealOnScroll.observe(el);
     });
-
-    /* ==========================================================================
-       Animated Skill Progress Bars — removed (replaced by language badges)
-       ========================================================================== */
 
     /* ==========================================================================
        Contact Form Validation

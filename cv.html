@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- html2pdf library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
 
@@ -21,6 +22,7 @@
             --text-light: #666;
             --bg-color: #f4f7f6;
         }
+
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-color);
@@ -31,11 +33,13 @@
             flex-direction: column;
             align-items: center;
         }
+
         .actions {
             margin-bottom: 20px;
             display: flex;
             gap: 15px;
         }
+
         .btn {
             padding: 10px 20px;
             background-color: var(--primary-color);
@@ -48,38 +52,44 @@
             font-weight: 500;
             transition: background 0.3s;
         }
+
         .btn:hover {
             background-color: #4f46e5;
         }
+
         .cv-container {
             background: #fff;
             width: 100%;
             max-width: 800px;
             padding: 40px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
             border-radius: 8px;
         }
-        
+
         .header {
             text-align: center;
             border-bottom: 2px solid var(--primary-color);
             padding-bottom: 20px;
             margin-bottom: 20px;
         }
+
         .header h1 {
             margin: 0 0 10px;
             font-size: 28px;
             color: var(--primary-color);
         }
+
         .header p {
             margin: 5px 0;
             color: var(--text-light);
             font-size: 14px;
         }
+
         .header a {
             color: var(--primary-color);
             text-decoration: none;
         }
+
         .section-title {
             color: var(--primary-color);
             font-size: 18px;
@@ -89,27 +99,33 @@
             margin-bottom: 15px;
             text-transform: uppercase;
         }
+
         .content p {
             font-size: 14px;
             line-height: 1.6;
             margin-bottom: 10px;
         }
+
         .content ul {
             padding-left: 20px;
             margin-top: 5px;
         }
+
         .content li {
             font-size: 14px;
             line-height: 1.6;
             margin-bottom: 5px;
         }
+
         .job-item {
             margin-bottom: 15px;
         }
+
         .job-title {
             font-weight: 600;
             margin-bottom: 2px;
         }
+
         .job-meta {
             font-size: 13px;
             color: var(--text-light);
@@ -118,64 +134,76 @@
         }
     </style>
 </head>
+
 <body>
 
     <div class="actions">
         <button class="btn" onclick="downloadPDF()"><i class="fas fa-file-pdf"></i> Download as PDF</button>
-        <a href="index.html" class="btn" style="background-color: #64748b;"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+        <a href="index.html" class="btn" style="background-color: #64748b;"><i class="fas fa-arrow-left"></i> Back to
+            Portfolio</a>
     </div>
 
     <div class="cv-container" id="cv-content">
         <div class="header">
             <h1>Rana Abd El Moneam Mohamed</h1>
             <p>
-                Alexandria, Egypt | (+20) 01026188426 | <a href="mailto:rana24mohmed@gmail.com">rana24mohmed@gmail.com</a><br>
-                LinkedIn: <a href="https://www.linkedin.com/in/ranaabdelmoneam" target="_blank">linkedin.com/in/ranaabdelmoneam</a>
+                Alexandria, Egypt | (+20) 01026188426 | <a
+                    href="mailto:rana24mohmed@gmail.com">rana24mohmed@gmail.com</a><br>
+                LinkedIn: <a href="https://www.linkedin.com/in/ranaabdelmoneam/"
+                    target="_blank">linkedin.com/in/ranaabdelmoneam</a>
             </p>
         </div>
 
         <div class="content">
             <h2 class="section-title">1. Professional Summary</h2>
-            <p>Junior UI/UX Designer and Computer Engineering Graduate with hands-on experience in user research, wireframing, prototyping, usability testing, and design thinking. Completed 3+ UX case studies and designed 20+ mobile screens using Figma with strong focus on usability, accessibility, and user-centered design. Passionate about creating intuitive digital experiences and improving product usability through research-driven design decisions.</p>
+            <p>Junior UI/UX Designer and Computer Engineering Graduate with hands-on experience in user research,
+                wireframing, prototyping, usability testing, and design thinking. Completed 3+ UX case studies and
+                designed 20+ mobile screens using Figma with strong focus on usability, accessibility, and user-centered
+                design. Passionate about creating intuitive digital experiences and improving product usability through
+                research-driven design decisions.</p>
 
             <h2 class="section-title">2. Skills</h2>
             <ul>
-                <li><strong>UX Skills:</strong> User Research, Personas, Empathy Mapping, User Journey Mapping, Information Architecture, Wireframing, Prototyping, Usability Testing, Design Thinking</li>
-                <li><strong>UI Skills:</strong> Visual Design, Interaction Design, Responsive Design, Accessibility, Design Systems</li>
+                <li><strong>UX Skills:</strong> User Research, Personas, Empathy Mapping, User Journey Mapping,
+                    Information Architecture, Wireframing, Prototyping, Usability Testing, Design Thinking</li>
+                <li><strong>UI Skills:</strong> Visual Design, Interaction Design, Responsive Design, Accessibility,
+                    Design Systems</li>
                 <li><strong>Tools:</strong> Figma, Adobe Photoshop, Canva, FigJam, Miro</li>
-                <li><strong>Other Skills:</strong> Problem Solving, Communication, Teamwork, Time Management, Adaptability</li>
+                <li><strong>Other Skills:</strong> Problem Solving, Communication, Teamwork, Time Management,
+                    Adaptability</li>
             </ul>
 
             <h2 class="section-title">3. Education</h2>
             <div class="job-item">
                 <div class="job-title">Bachelor of Computer Engineering</div>
                 <div class="job-meta">Pharos University in Alexandria (PUA) | 2024</div>
-                <p><strong>Graduation Project:</strong> Currency Detection System Using Egyptian Banknotes (Grade: Excellent)</p>
+                <p><strong>Graduation Project:</strong> Currency Detection System Using Egyptian Banknotes (Grade:
+                    Excellent)</p>
             </div>
 
             <h2 class="section-title">4. Projects</h2>
             <div class="job-item">
-                <div class="job-title">InDrive App UX Case Study</div>
+                <div class="job-title"><a href="https://www.behance.net/gallery/258690649/NOOR-Smart-Energy-Management-App-UIUX-Case-Study" target="_blank" style="color: inherit; text-decoration: none;">NOOR — Smart Energy Management App UI/UX Case Study</a></div>
                 <ul>
-                    <li>Conducted user research with 10+ users to identify pain points</li>
-                    <li>Created 3 user flows, wireframes, and high-fidelity prototypes using Figma</li>
-                    <li>Improved navigation efficiency by 30% through redesign recommendations</li>
+                    <li>Designed a smart energy management app to monitor electricity consumption and household devices</li>
+                    <li>Created user flows and screens for meter balance recharge, payments, and technical service requests</li>
+                    <li>Built the end-to-end UI/UX case study in Figma (<a href="https://www.behance.net/gallery/258690649/NOOR-Smart-Energy-Management-App-UIUX-Case-Study" target="_blank">View on Behance</a>)</li>
                 </ul>
             </div>
             <div class="job-item">
-                <div class="job-title">InstaPay UX Analysis & Optimization</div>
+                <div class="job-title"><a href="https://www.behance.net/gallery/254992815/Yala-GO-Mobility-App-UXUI-Case-Study" target="_blank" style="color: inherit; text-decoration: none;">Yala GO — Mobility App UX/UI Case Study</a></div>
                 <ul>
-                    <li>Applied 5W’s Problem Solving Framework</li>
-                    <li>Analyzed 5+ user journeys to identify usability issues</li>
-                    <li>Proposed accessibility and UX improvements to enhance user experience</li>
+                    <li>Designed a mobility mobile app experience focused on clear trip booking and commuter navigation</li>
+                    <li>Created structured user flows, wireframes, and consistent UI components across app screens</li>
+                    <li>Built interactive prototypes and the full UX/UI case study in Figma (<a href="https://www.behance.net/gallery/254992815/Yala-GO-Mobility-App-UXUI-Case-Study" target="_blank">View on Behance</a>)</li>
                 </ul>
             </div>
             <div class="job-item">
-                <div class="job-title">Mobile App Redesign Concept</div>
+                <div class="job-title"><a href="https://www.behance.net/gallery/258692467/Masar-UIUX-Case-Study" target="_blank" style="color: inherit; text-decoration: none;">Masar — Learning Platform UI/UX Case Study</a></div>
                 <ul>
-                    <li>Redesigned 10+ screens improving navigation and visual hierarchy</li>
-                    <li>Built interactive prototypes using Figma</li>
-                    <li>Enhanced consistency and accessibility across UI components</li>
+                    <li>Redesigned the path to course fit, enrollment, and learner return</li>
+                    <li>Covered problem framing, user research, and actionable UX insights</li>
+                    <li>Designed user flows and UI/UX solutions in Figma (<a href="https://www.behance.net/gallery/258692467/Masar-UIUX-Case-Study" target="_blank">View on Behance</a>)</li>
                 </ul>
             </div>
 
@@ -221,15 +249,16 @@
         function downloadPDF() {
             var element = document.getElementById('cv-content');
             var opt = {
-                margin:       10,
-                filename:     'Rana_AbdElMoneam_CV.pdf',
-                image:        { type: 'jpeg', quality: 0.98 },
-                html2canvas:  { scale: 2 },
-                jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' }
+                margin: 10,
+                filename: 'Rana_AbdElMoneam_CV.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2 },
+                jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
             };
 
             html2pdf().set(opt).from(element).save();
         }
     </script>
 </body>
+
 </html>
